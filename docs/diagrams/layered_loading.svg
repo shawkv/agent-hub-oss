@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1120" height="360" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">分层加载机制（新 AI 客户端接手流程）</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">铁律：先读索引，再按任务按需加载；严禁一次性全量加载所有文档</text>
+  <rect x="866" y="26" width="206" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="969.0" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">Context Hygiene</text>
+  <rect x="48" y="128" width="152" height="72" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="124.0" y="159.0" font-size="12.5" font-weight="700" fill="#5B21B6" text-anchor="middle">新 AI 客户端</text>
+  <text x="124.0" y="181.3" font-size="10.8" fill="#6D28D9" text-anchor="middle">会话启动</text>
+  <line x1="200" y1="164" x2="222" y2="164" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="222" y="128" width="152" height="72" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="298.0" y="159.0" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">START_HERE</text>
+  <text x="298.0" y="181.3" font-size="10.8" fill="#475569" text-anchor="middle">规则总纲</text>
+  <line x1="374" y1="164" x2="396" y2="164" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="396" y="128" width="152" height="72" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="472.0" y="159.0" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">01_Workspace</text>
+  <text x="472.0" y="181.3" font-size="10.8" fill="#475569" text-anchor="middle">项目索引</text>
+  <line x1="548" y1="164" x2="570" y2="164" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="570" y="128" width="152" height="72" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="646.0" y="159.0" font-size="12.5" font-weight="700" fill="#155E75" text-anchor="middle">ai-entry.md</text>
+  <text x="646.0" y="181.3" font-size="10.8" fill="#0E7490" text-anchor="middle">按任务选项目</text>
+  <line x1="722" y1="164" x2="744" y2="164" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="744" y="128" width="152" height="72" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="820.0" y="159.0" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">按需加载</text>
+  <text x="820.0" y="181.3" font-size="10.8" fill="#475569" text-anchor="middle">规范 / 经验</text>
+  <line x1="896" y1="164" x2="918" y2="164" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="918" y="128" width="152" height="72" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="994.0" y="159.0" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">读源码动手</text>
+  <text x="994.0" y="181.3" font-size="10.8" fill="#047857" text-anchor="middle">执行任务</text>
+  <rect x="222" y="238" width="152" height="54" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="298.0" y="261.2" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">00_System</text>
+  <text x="298.0" y="278.0" font-size="10.8" fill="#475569" text-anchor="middle">画像 / 安全边界</text>
+  <line x1="298" y1="200" x2="298" y2="238" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 298 128 L 298 96 L 820 96 L 820 128" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow-red)"/>
+  <rect x="498.0" y="82.0" width="124.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="560.0" y="93.0" font-size="10" font-weight="600" fill="#B91C1C" text-anchor="middle">禁止跳过索引直接全量加载</text>
+</svg>

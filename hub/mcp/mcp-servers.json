@@ -1,0 +1,38 @@
+{
+  "playwright": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@playwright/mcp@latest",
+      "--browser",
+      "chrome",
+      "--user-data-dir",
+      "~/.cache/agent-browser"
+    ]
+  },
+  "tapd": {
+    "command": "~/.codex/bin/tapd-mcp.sh"
+  },
+  "jenkins": {
+    "command": "~/.codex/bin/jenkins-mcp.sh"
+  },
+  "lanhu": {
+    "command": "/opt/homebrew/bin/node",
+    "args": [
+      "~/.codex/bin/lanhu-mcp-server.mjs"
+    ]
+  },
+  "context7": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@upstash/context7-mcp"
+    ]
+  },
+  "deja": {
+    "command": "/opt/homebrew/bin/deja",
+    "args": [
+      "mcp"
+    ]
+  }
+}

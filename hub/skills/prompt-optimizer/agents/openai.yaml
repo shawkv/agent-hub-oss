@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prompt Optimizer"
+  short_description: "Explicitly turn requests into actionable prompts"
+  default_prompt: "Use $prompt-optimizer to turn my request into a complete, copyable execution prompt."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 410" width="1120" height="410" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1120" height="410" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">One Hub 三层同步架构</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">源在 git，生效在链接，漂移靠校验 · 一次维护，多 AI 工具自动生效</text>
+  <rect x="797" y="26" width="275" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="934.5" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">v3 · Post-Commit Hook</text>
+  <rect x="64" y="128" width="280" height="152" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="204.0" y="179.7" font-size="13.5" font-weight="700" fill="#1E40AF" text-anchor="middle">① 真源层 AI-KB hub/（git）</text>
+  <text x="204.0" y="220.7" font-size="10.8" fill="#475569" text-anchor="middle">rules/ · skills/ · agents/ · mcp/</text>
+  <text x="204.0" y="255.7" font-size="10" fill="#64748B" text-anchor="middle">manifest.tsv + global-rules.md</text>
+  <rect x="420" y="128" width="280" height="152" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="560.0" y="179.7" font-size="13.5" font-weight="700" fill="#155E75" text-anchor="middle">② 生效中枢 ~/.agents/</text>
+  <text x="560.0" y="220.7" font-size="10.8" fill="#0E7490" text-anchor="middle">AGENTS.md + skills/ + agents/</text>
+  <text x="560.0" y="255.7" font-size="10" fill="#64748B" text-anchor="middle">受控生成 · 禁止手改</text>
+  <rect x="776" y="108" width="280" height="192" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="916.0" y="173.3" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">③ 各工具薄入口</text>
+  <text x="916.0" y="225.1" font-size="10.8" fill="#475569" text-anchor="middle">Codex · Claude · Gemini · Cursor</text>
+  <text x="916.0" y="269.3" font-size="10" fill="#64748B" text-anchor="middle">Kimi · Qwen · DSH · Agnes</text>
+  <line x1="344" y1="184" x2="420" y2="184" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <rect x="343.8" y="169.0" width="76.5" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="382.0" y="180.0" font-size="10" font-weight="600" fill="#1D4ED8" text-anchor="middle">--apply</text>
+  <line x1="700" y1="184" x2="776" y2="184" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="685.5" y="164.0" width="105.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="738.0" y="175.0" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">symlink/原生</text>
+  <path d="M 204 280 L 204 334 L 916 334 L 916 300" fill="none" stroke="#059669" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <rect x="469.5" y="316.0" width="181.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="560.0" y="327.0" font-size="10" font-weight="600" fill="#065F46" text-anchor="middle">生成薄入口（工具增量 + 共享规则）</text>
+  <rect x="420" y="348" width="280" height="42" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1"/>
+  <text x="560.0" y="373.5" font-size="11.5" font-weight="700" fill="#065F46" text-anchor="middle">sync --check 漂移报告（哈希 + 链接校验）</text>
+  <path d="M 204 128 L 204 96 L 560 96 L 560 128" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <rect x="196.5" y="82.0" width="371.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="382.0" y="93.0" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">git post-commit 自动触发 --apply + --check</text>
+</svg>

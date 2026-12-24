@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 450" width="1180" height="450" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1180" height="450" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">需求交付流水线（story-agent 姊妹引擎 · V1）</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">PRD → 位置回验条款 → 评审包 → 功能点基线（唯一开发放行）· 判定全部是代码</text>
+  <rect x="926" y="26" width="206" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1029.0" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">S0–S3 · V1 Live</text>
+  <rect x="48" y="128" width="126" height="68" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="111.0" y="157.2" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">需求单</text>
+  <text x="111.0" y="178.3" font-size="10.8" fill="#475569" text-anchor="middle">+ UI 设计稿</text>
+  <rect x="198" y="128" width="152" height="68" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="274.0" y="151.1" font-size="12.5" font-weight="700" fill="#155E75" text-anchor="middle">S0 输入分诊</text>
+  <text x="274.0" y="169.5" font-size="10.8" fill="#0E7490" text-anchor="middle">附件/评论/用例</text>
+  <text x="274.0" y="185.1" font-size="10" fill="#64748B" text-anchor="middle">端归属禁猜</text>
+  <rect x="374" y="128" width="162" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="455.0" y="151.1" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">S1 条款解析</text>
+  <text x="455.0" y="169.5" font-size="10.8" fill="#475569" text-anchor="middle">GLM 抽条款 + 回验</text>
+  <text x="455.0" y="185.1" font-size="10" fill="#64748B" text-anchor="middle">缺口 10 条规则</text>
+  <rect x="560" y="142" width="134" height="40" rx="20.0" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="627.0" y="166.0" font-size="11" font-weight="600" fill="#92400E" text-anchor="middle">闸门① 条款人审</text>
+  <rect x="718" y="128" width="142" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="789.0" y="157.2" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">S2 评审包</text>
+  <text x="789.0" y="178.3" font-size="10.8" fill="#475569" text-anchor="middle">四清单待回填</text>
+  <rect x="884" y="142" width="144" height="40" rx="20.0" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="956.0" y="166.0" font-size="11" font-weight="600" fill="#92400E" text-anchor="middle">评审确认 · oral</text>
+  <line x1="174" y1="162" x2="198" y2="162" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="350" y1="162" x2="374" y2="162" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="536" y1="162" x2="560" y2="162" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="694" y1="162" x2="718" y2="162" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="860" y1="162" x2="884" y2="162" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 956 182 L 956 226 L 244 226 L 244 252" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="128" y="254" width="232" height="72" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="244.0" y="278.5" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">S3 功能点基线</text>
+  <text x="244.0" y="297.9" font-size="10.8" fill="#475569" text-anchor="middle">条款 × 用例 × 落点 × 排期</text>
+  <text x="244.0" y="314.5" font-size="10" fill="#64748B" text-anchor="middle">UI 切图 + 状态链路门禁</text>
+  <rect x="396" y="270" width="184" height="40" rx="20.0" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="488.0" y="294.0" font-size="11.5" font-weight="600" fill="#92400E" text-anchor="middle">闸门② 唯一开发放行</text>
+  <rect x="616" y="254" width="224" height="72" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="728.0" y="278.5" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">开发契约生效</text>
+  <text x="728.0" y="297.9" font-size="10.8" fill="#047857" text-anchor="middle">无条款改动 = 超范围红线</text>
+  <text x="728.0" y="314.5" font-size="10" fill="#64748B" text-anchor="middle">S4 对账 / S7 自查同源</text>
+  <rect x="876" y="254" width="210" height="72" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="981.0" y="278.5" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">V2 / V3 演进</text>
+  <text x="981.0" y="297.9" font-size="10.8" fill="#475569" text-anchor="middle">S4–S9 全链路接管</text>
+  <text x="981.0" y="314.5" font-size="10" fill="#64748B" text-anchor="middle">e2e_verify S5/S7 接缝</text>
+  <line x1="360" y1="290" x2="396" y2="290" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="580" y1="290" x2="616" y2="290" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <line x1="840" y1="290" x2="876" y2="290" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <rect x="128" y="358" width="958" height="46" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="607.0" y="385.5" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">单据账本（private/reports/pipeline-runs/&lt;run_id&gt;/）：clauses.json · review_pack.md · matrix.csv · 契约快照</text>
+  <text x="48" y="432" font-size="11" fill="#64748B">双引擎分流：Bug 单 → bugfix-agent；需求单 → story-agent（共享 V6 评分/验证纪律，独立 LangGraph 状态机）。</text>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1120" height="400" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">度量闭环（教训 → 规则 → 闸门）</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">每次返工 ≥ 1 次或出现意外必须沉淀 lesson 并规则化回流，否则不视为会话结束</text>
+  <rect x="808" y="26" width="264" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="940.0" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">Continuous Evolution</text>
+  <rect x="64" y="164" width="174" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="151.0" y="193.2" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">流水线执行</text>
+  <text x="151.0" y="214.3" font-size="10.8" fill="#475569" text-anchor="middle">P0–P9 实战</text>
+  <rect x="294" y="108" width="174" height="60" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="381.0" y="133.8" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">证据账本</text>
+  <text x="381.0" y="152.4" font-size="10.8" fill="#475569" text-anchor="middle">stages.md</text>
+  <rect x="524" y="108" width="174" height="60" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="611.0" y="133.8" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">度量日志</text>
+  <text x="611.0" y="152.4" font-size="10.8" fill="#475569" text-anchor="middle">性能与返工</text>
+  <rect x="754" y="108" width="150" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="829.0" y="133.8" font-size="12.5" font-weight="700" fill="#5B21B6" text-anchor="middle">月度回顾</text>
+  <text x="829.0" y="152.4" font-size="10.8" fill="#6D28D9" text-anchor="middle">指标决议</text>
+  <rect x="942" y="86" width="134" height="46" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1"/>
+  <text x="1009.0" y="105.8" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">放开下一闸门</text>
+  <text x="1009.0" y="120.0" font-size="10.8" fill="#047857" text-anchor="middle">数据达标</text>
+  <rect x="942" y="148" width="134" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1"/>
+  <text x="1009.0" y="167.8" font-size="12.5" font-weight="700" fill="#B91C1C" text-anchor="middle">收紧 / 暂停</text>
+  <text x="1009.0" y="182.0" font-size="10.8" fill="#7F1D1D" text-anchor="middle">数据恶化</text>
+  <rect x="294" y="224" width="174" height="60" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="381.0" y="249.8" font-size="12.5" font-weight="700" fill="#B91C1C" text-anchor="middle">踩坑 / 返工</text>
+  <text x="381.0" y="268.4" font-size="10.8" fill="#7F1D1D" text-anchor="middle">逃逸与误判</text>
+  <rect x="524" y="224" width="174" height="60" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="611.0" y="249.8" font-size="12.5" font-weight="700" fill="#92400E" text-anchor="middle">Lesson 沉淀</text>
+  <text x="611.0" y="268.4" font-size="10.8" fill="#92400E" text-anchor="middle">按统一模板</text>
+  <rect x="754" y="224" width="198" height="60" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="853.0" y="249.8" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">规则化落回</text>
+  <text x="853.0" y="268.4" font-size="10.8" fill="#047857" text-anchor="middle">真源 rules / gate / Canary</text>
+  <path d="M 238 182 L 266 182 L 266 138 L 294 138" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="468" y1="138" x2="524" y2="138" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="698" y1="138" x2="754" y2="138" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 904 128 L 942 109" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <path d="M 904 148 L 942 171" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+  <path d="M 238 214 L 266 214 L 266 254 L 294 254" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+  <line x1="468" y1="254" x2="524" y2="254" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+  <line x1="698" y1="254" x2="754" y2="254" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <path d="M 853 284 L 853 336 L 151 336 L 151 232" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow-blue)"/>
+  <rect x="440.0" y="322.0" width="124.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="502.0" y="333.0" font-size="10" font-weight="600" fill="#1D4ED8" text-anchor="middle">规则与门禁反哺下一轮执行</text>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "工程改动守则"
+  short_description: "证据驱动的最小改动与确认式工程交付流程"
+  default_prompt: "Use $engineering-change-guard to analyze this coding request before making changes."

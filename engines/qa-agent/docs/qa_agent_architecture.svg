@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="760" fill="#F8FAFC"/>
+
+  <!-- Header -->
+  <text x="48" y="46" font-size="22" font-weight="700" fill="#0F172A">QA-Master Agent (qa-agent) 分层架构图</text>
+  <text x="48" y="70" font-size="13" fill="#64748B">LangGraph 第四姊妹引擎 · 对标 P10 测试专家 · 零污染 Mock（禁入业务仓提交）· 三权分立防假绿 · FTS5 飞轮记忆</text>
+  <rect x="928" y="30" width="224" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1040" y="51" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">Phase 0–3 已落地 · Canary 24/24</text>
+
+  <!-- Layer 1: Inputs -->
+  <rect x="48" y="96" width="1104" height="84" rx="10" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#shadow)"/>
+  <text x="68" y="120" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.8">INPUT SOURCES · 输入层</text>
+  <rect x="68" y="130" width="248" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="192" y="154" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">story-agent (S0–S3 PRD/条款)</text>
+  <rect x="336" y="130" width="248" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="460" y="154" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">测试用例 (Excel / 钉钉表)</text>
+  <rect x="604" y="130" width="260" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="734" y="154" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">Android / iOS / Flutter 源码</text>
+  <rect x="884" y="130" width="248" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="1008" y="154" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">bugfix-gate / 日常自测请求</text>
+
+  <!-- Arrows L1 -> L2 -->
+  <line x1="600" y1="180" x2="600" y2="206" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: T0-T2 Blind Spot & Compiler -->
+  <rect x="48" y="208" width="1104" height="122" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="68" y="232" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="0.8">T0–T2 · 盲区猎杀与用例分诊层（确定性代码 · Fail-Closed）</text>
+
+  <rect x="68" y="244" width="160" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="148" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O1 真路由核验</text>
+  <text x="148" y="287" font-size="11" fill="#475569" text-anchor="middle">字面量→常量→Page</text>
+  <text x="148" y="303" font-size="10" fill="#64748B" text-anchor="middle">防同名错页</text>
+
+  <rect x="242" y="244" width="166" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="325" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O2 跨端契约对称</text>
+  <text x="325" y="287" font-size="11" fill="#475569" text-anchor="middle">KT / Swift / Dart</text>
+  <text x="325" y="303" font-size="10" fill="#64748B" text-anchor="middle">防漏字段/归档缺口</text>
+
+  <rect x="422" y="244" width="160" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="502" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O3 缓存同源审计</text>
+  <text x="502" y="287" font-size="11" fill="#475569" text-anchor="middle">全仓扫读写方</text>
+  <text x="502" y="303" font-size="10" fill="#64748B" text-anchor="middle">含 Flutter/H5 桥</text>
+
+  <rect x="596" y="244" width="166" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="679" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O4 边界与截断</text>
+  <text x="679" y="287" font-size="11" fill="#475569" text-anchor="middle">trim / null / 字符截断</text>
+  <text x="679" y="303" font-size="10" fill="#64748B" text-anchor="middle">0.5→Int / 超长折行</text>
+
+  <rect x="776" y="244" width="166" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="859" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O5 多语言与硬编码</text>
+  <text x="859" y="287" font-size="11" fill="#475569" text-anchor="middle">CJK 扫描 + Widget 矩阵</text>
+  <text x="859" y="303" font-size="10" fill="#64748B" text-anchor="middle">禁遮挡/重叠/溢出</text>
+
+  <rect x="956" y="244" width="176" height="68" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1044" y="268" font-size="12" font-weight="700" fill="#1E40AF" text-anchor="middle">O6 范围剥离与冲突</text>
+  <text x="1044" y="287" font-size="11" fill="#475569" text-anchor="middle">APP / NON_APP / HUMAN</text>
+  <text x="1044" y="303" font-size="10" fill="#64748B" text-anchor="middle">识别 SPEC_CONFLICT</text>
+
+  <!-- Gate 1 -->
+  <line x1="600" y1="330" x2="600" y2="358" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="444" y="360" width="312" height="30" rx="15" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="600" y="380" font-size="12" font-weight="600" fill="#92400E" text-anchor="middle">人工闸门① · 冻结 Test IR 断言（禁改弱）</text>
+
+  <!-- Arrow G1 -> L3 -->
+  <line x1="600" y1="390" x2="600" y2="416" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3: Execution, Mock, Judge -->
+  <rect x="48" y="418" width="538" height="162" rx="10" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#shadow)"/>
+  <text x="68" y="442" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.8">T3–T4 · 零污染执行与外部 Mock 编排（Actor）</text>
+  <rect x="68" y="454" width="238" height="50" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="187" y="476" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">前置三查 + 能力探针</text>
+  <text x="187" y="494" font-size="11" fill="#64748B" text-anchor="middle">域名/租户/独占锁/构建指纹</text>
+  <rect x="320" y="454" width="246" height="50" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="443" y="476" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">自动 Mock 分流（仓库外）</text>
+  <text x="443" y="494" font-size="11" fill="#64748B" text-anchor="middle">T0 真实 → T1 拦截 → T2 注入</text>
+  <rect x="68" y="516" width="498" height="46" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="317" y="536" font-size="11.5" font-weight="700" fill="#B91C1C" text-anchor="middle">红线：严禁改 UI 壳造假图 · 业务仓 Mock 代码提交前必须全部撤回</text>
+  <text x="317" y="553" font-size="10.5" fill="#7F1D1D" text-anchor="middle">真人式逐步执行 · 全程觉知 Crash/ERROR/弹窗/错位/中文残留/死循环请求</text>
+
+  <line x1="586" y1="499" x2="612" y2="499" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+  <rect x="614" y="418" width="538" height="162" rx="10" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#shadow)"/>
+  <text x="634" y="442" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.8">T4.5–T6 · 独立裁判与修复闭环（Judge &amp; Fix）</text>
+  <rect x="634" y="454" width="242" height="50" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="755" y="476" font-size="12" font-weight="600" fill="#1E40AF" text-anchor="middle">engines/core/verify_contract</text>
+  <text x="755" y="494" font-size="11" fill="#475569" text-anchor="middle">新鲜度 / 零断言禁绿 / 成对复现</text>
+  <rect x="890" y="454" width="242" height="50" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="1011" y="476" font-size="12" font-weight="600" fill="#0F172A" text-anchor="middle">独立 Judge（无执行上下文）</text>
+  <text x="1011" y="494" font-size="11" fill="#64748B" text-anchor="middle">PASS / FAIL / UNVERIFIABLE</text>
+  <rect x="634" y="516" width="498" height="46" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="883" y="536" font-size="12" font-weight="600" fill="#1E293B" text-anchor="middle">FAIL → 分诊调 bugfix-agent（A 类最小修 / B 类人工闸门② · ≤3 轮止损）</text>
+  <text x="883" y="553" font-size="10.5" fill="#475569" text-anchor="middle">Before-FAIL → Fix → After-PASS 同指纹回归 + Diff 反推老场景守恒</text>
+
+  <!-- Arrows L3 -> L4 -->
+  <line x1="317" y1="580" x2="317" y2="612" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="883" y1="580" x2="883" y2="612" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Layer 4: Delivery & Memory Flywheel -->
+  <rect x="48" y="614" width="538" height="106" rx="10" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#shadow)"/>
+  <text x="68" y="638" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.8">T7 · 事务级交付层（人工闸门③前）</text>
+  <text x="68" y="666" font-size="13" font-weight="600" fill="#0F172A">钉钉表格事务回填：快照 → 保 K/L 列 → 清旧图贴新图 → canvas[1] 回读</text>
+  <text x="68" y="688" font-size="11.5" fill="#64748B">证据包 SHA256 清单 · 显式标注 REAL_ENV / REAL_UI_DATA_MOCK / 非实机参考图</text>
+  <text x="68" y="707" font-size="11.5" fill="#64748B">TAPD 结论草稿 / GitLab MR 核验（外写动作需人工授权）</text>
+
+  <rect x="614" y="614" width="538" height="106" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4" filter="url(#shadow)"/>
+  <text x="634" y="638" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="0.8">T8 · 进化飞轮记忆层（qa_memory.db · SQLite FTS5 + LIKE）</text>
+  <text x="634" y="666" font-size="13" font-weight="600" fill="#0F172A">route_atlas · device_quirks · ui_heal_rules · blind_spot_rules</text>
+  <text x="634" y="688" font-size="11.5" fill="#475569">case_recipes（Test IR 缓存）· bug_escapes（真人逃逸缺陷 → 永久 Canary）</text>
+  <text x="634" y="707" font-size="11.5" fill="#2563EB" font-weight="600">每次跑测自动沉淀 · 正对照准入 · shadow_eval 晋级与误判熔断</text>
+
+  <!-- Flywheel Feedback Arrow -->
+  <path d="M 1152 667 L 1176 667 L 1176 278 L 1154 278" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrow-blue)"/>
+  <text x="1169" y="478" font-size="10.5" font-weight="600" fill="#2563EB" transform="rotate(-90 1169 478)" text-anchor="middle">飞轮反哺（0-Token 规则 + Canary）</text>
+</svg>

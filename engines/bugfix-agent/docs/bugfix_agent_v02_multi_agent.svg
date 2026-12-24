@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1120" height="460" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">bugfix-agent v0.2 路线图：多 Agent 拆分</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">主图退化为 Supervisor（路由 + 状态聚合 + 闸门挂起），分析与执行下沉为 5 个独立子图 Agent</text>
+  <rect x="877" y="26" width="195" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="974.5" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">v0.2 Blueprint</text>
+  <rect x="360" y="102" width="400" height="62" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="560.0" y="128.7" font-size="14" font-weight="700" fill="#1E40AF" text-anchor="middle">Supervisor 主图</text>
+  <text x="560.0" y="147.9" font-size="10.8" fill="#475569" text-anchor="middle">确定性路由 · 状态聚合 · 闸门①②③ interrupt</text>
+  <path d="M 560 164 L 560 196 L 144 196 L 144 218" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="48" y="220" width="192" height="92" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="144.0" y="251.3" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">① 读单+文档 Agent</text>
+  <text x="144.0" y="276.1" font-size="10.8" fill="#475569" text-anchor="middle">intake / triage</text>
+  <text x="144.0" y="297.3" font-size="10" fill="#64748B" text-anchor="middle">拉单 + 档案/RAG</text>
+  <path d="M 560 164 L 560 196 L 352 196 L 352 218" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="256" y="220" width="192" height="92" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="352.0" y="251.3" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">② 定位+修复 Agent</text>
+  <text x="352.0" y="276.1" font-size="10.8" fill="#475569" text-anchor="middle">investigate / fixaudit</text>
+  <text x="352.0" y="297.3" font-size="10" fill="#64748B" text-anchor="middle">内嵌闸门①</text>
+  <path d="M 560 164 L 560 196 L 560 196 L 560 218" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="464" y="220" width="192" height="92" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="560.0" y="251.3" font-size="12.5" font-weight="700" fill="#155E75" text-anchor="middle">③ 自测+截图 Agent</text>
+  <text x="560.0" y="276.1" font-size="10.8" fill="#0E7490" text-anchor="middle">verifier 子图</text>
+  <text x="560.0" y="297.3" font-size="10" fill="#64748B" text-anchor="middle">M2 自愈循环</text>
+  <path d="M 560 164 L 560 196 L 768 196 L 768 218" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="672" y="220" width="192" height="92" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="768.0" y="251.3" font-size="12.5" font-weight="700" fill="#5B21B6" text-anchor="middle">④ Review+回归 Agent</text>
+  <text x="768.0" y="276.1" font-size="10.8" fill="#6D28D9" text-anchor="middle">对抗审查 P7</text>
+  <text x="768.0" y="297.3" font-size="10" fill="#64748B" text-anchor="middle">场景库回归</text>
+  <path d="M 560 164 L 560 196 L 976 196 L 976 218" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="880" y="220" width="192" height="92" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="976.0" y="251.3" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">⑤ 交付 Agent</text>
+  <text x="976.0" y="276.1" font-size="10.8" fill="#047857" text-anchor="middle">execute / submit</text>
+  <text x="976.0" y="297.3" font-size="10" fill="#64748B" text-anchor="middle">闸门②③ 唯一授权</text>
+  <rect x="360" y="356" width="400" height="56" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="560.0" y="380.1" font-size="12.5" font-weight="700" fill="#B91C1C" text-anchor="middle">gate-check 确定性门禁（条件 6 / 11 证据直连）</text>
+  <text x="560.0" y="397.4" font-size="10.8" fill="#7F1D1D" text-anchor="middle">路由是代码 · 判定是代码 · 写操作仅闸门②后可达</text>
+  <path d="M 560 312 L 560 356" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrow-blue)"/>
+  <rect x="577.8" y="325.0" width="76.5" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="616.0" y="336.0" font-size="10" font-weight="600" fill="#1D4ED8" text-anchor="middle">M4 证据直连</text>
+  <text x="48" y="442" font-size="11" fill="#64748B">注：每个子图对应独立状态切片（graph-as-node），拆分不放松三条铁律。</text>
+</svg>

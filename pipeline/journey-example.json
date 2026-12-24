@@ -1,0 +1,24 @@
+{
+  "name": "派发任务设置-保存返回-回归",
+  "package": "com.xunce.inspections",
+  "output_dir": null,
+  "steps": [
+    { "action": "launch" },
+    { "action": "wait", "seconds": 3 },
+    { "action": "screenshot", "name": "launch" },
+    { "action": "assert_ocr", "contains": ["我的"], "name": "home" },
+    { "action": "tap", "x": 540, "y": 2100, "_note": "智能派单入口坐标按机型/分辨率调整" },
+    { "action": "wait", "seconds": 2 },
+    { "action": "screenshot", "name": "menu" },
+    { "action": "tap", "x": 540, "y": 400, "_note": "派发任务设置条目坐标按实际位置调整" },
+    { "action": "wait", "seconds": 3 },
+    { "action": "assert_ocr", "contains": ["派发任务设置"], "name": "task-setting-page" },
+    { "action": "screenshot", "name": "task-setting" },
+    { "action": "tap", "x": 540, "y": 700, "_note": "选中某任务进详情" },
+    { "action": "wait", "seconds": 3 },
+    { "action": "tap", "x": 540, "y": 1900, "_note": "保存按钮" },
+    { "action": "wait", "seconds": 2 },
+    { "action": "screenshot", "name": "after-save" },
+    { "action": "assert_ocr", "contains": ["派发任务设置"], "name": "back-to-list" }
+  ]
+}

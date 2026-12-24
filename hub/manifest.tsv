@@ -1,0 +1,97 @@
+# manifest.tsv — One Hub 同步清单（tab 分隔: tool / target / title / extra）
+# target 中 ~ 会被展开为 $HOME；extra 相对 hub/rules/
+codex	~/.codex/AGENTS.md	全局协作约定（Codex · One Hub 生成）	codex-extra.md
+claude	~/.claude/CLAUDE.md	Claude Global Workflow Rules（One Hub 生成）	claude-extra.md
+kimi	~/.kimi-code/AGENTS.md	全局规则（Kimi CLI · One Hub 生成）	kimi-extra.md
+qwen	~/.qwen/QWEN.md	全局规则（Qwen Code · One Hub 生成）	qwen-extra.md
+gemini	~/.gemini/GEMINI.md	全局规则（Gemini CLI · One Hub 生成）	gemini-extra.md
+dsh	~/.dsh/AGENTS.md	全局规则（DeepSeek DSH · One Hub 生成）	dsh-extra.md
+opencode	~/.config/opencode/AGENTS.md	全局规则（OpenCode · One Hub 生成）	opencode-extra.md
+---skill_dirs---
+~/.codex/skills
+~/.claude/skills
+~/.cursor/skills
+~/.qoder/skills
+~/.agnes/skills
+---skills---
+# 2026-09-24 纳管：原仅存在于中枢 ~/.agents/skills、未进真源（"第二真源"漂移源）
+Awesome-design
+TasteSkill
+ai-kb-guard
+android-branch-workflow
+android-bugfix-workflow
+android-build-check
+android-cli
+android-code-review
+android-jenkins-test-merge
+android-logcat-debug
+android-ui-journey-testing
+android_ui_verification
+androidble-maven-release
+brainstorming
+bugfix-gate
+bugfix-pipeline
+catchup
+cli-creator
+codex-remote-online
+cross-agent-handoff
+dispatching-parallel-agents
+engineering-change-guard
+executing-plans
+figma
+finishing-a-development-branch
+frontend-design
+gitlab-mr-automation
+hexscope-server-release
+intl-long-lang-ui-audit
+jenkins-job-config
+jenkins-package-trigger
+karpathy-guidelines
+lean-handoff
+managerapp-oss-release-upload
+mobile-agency
+onefound-qa
+pdf
+playwright
+playwright-interactive
+prompt-optimizer
+python-pptx-generator
+qa-master
+receiving-code-review
+release-gate
+requesting-code-review
+saas-pack
+saas-switch
+screenshot
+shareapp-android-workflow
+shareapp-batch-packaging
+shareapp-google-play-upload
+shareapp-tenant-deploy
+shareapp-tenant-switch
+shareapp-ub-eco-weekly-release
+sora
+story-gate
+subagent-driven-development
+systematic-debugging
+tapd-bug-submit-test
+tapd-release-train
+test-driven-development
+using-git-worktrees
+using-superpowers
+verification-before-completion
+web-doc-reader
+wechat-magazine-draft
+writing-plans
+writing-skills
+xa-api-replay
+---mcp---
+cursor	~/.cursor/mcp.json
+gemini	~/.gemini/settings.json
+claude_desktop	~/Library/Application Support/Claude/claude_desktop_config.json
+---agent_dirs---
+~/.codex/agents
+~/.cursor/agents
+~/.agnes/agents
+---agents---
+---memory---
+~/.agents/memory

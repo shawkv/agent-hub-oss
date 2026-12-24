@@ -1,0 +1,124 @@
+{
+  "_readme": [
+    "bugfix-pipeline 项目档案模板——新项目/新端（Android/iOS/前端/Java/Python）接入流水线时，复制本文件到 standards/project-profiles.json 的 projects 下作为一个新 key，按字段填齐即可开箱使用。",
+    "填不齐的字段：布尔能力填 false、文本填 \"待人工\"，流水线会在对应环节自动降级或停下询问，不会瞎跑。",
+    "confirmed=false 的任何字段：流水线禁止自动使用，执行到该处必须询问用户。",
+    "凭据只写引用名（account_ref），真实账号密码放 ~/.xa_api/accounts.json（0600），严禁写进本文件。"
+  ],
+  "project-key-example": {
+    "meta": {
+      "name": "项目显示名",
+      "platforms": ["android | ios | flutter | frontend | java | python（可多选）"],
+      "region": "CN | INTL",
+      "app_type": "B端 | C端"
+    },
+    "repo": {
+      "path": "本地仓库根绝对路径",
+      "git_dir": ".git 所在子目录（根目录则填 .）",
+      "remotes": {
+        "android": "git@... 仓库地址（按端填，没有的端删掉）",
+        "flutter": "git@...",
+        "ios": "git@...",
+        "frontend": "git@...",
+        "backend": "git@..."
+      },
+      "project_dirs": {
+        "android": "Android 工程相对路径",
+        "flutter": "Flutter 模块相对路径",
+        "ios": "iOS 工程相对路径",
+        "frontend": "前端工程相对路径",
+        "backend": "后端工程相对路径"
+      },
+      "package_name": "应用包名 / 服务名（隔离校验用）"
+    },
+    "branches": {
+      "_说明": "分支矩阵。每端 main=主分支 test=测试分支；confirmed=false 表示口径未确认，操作前必须问用户",
+      "android": { "main": "master/android", "test": "test/android", "feature_prefix": "android-fe-", "bugfix_prefix": "android-fix-", "confirmed": true },
+      "flutter": { "main": "master/flutter", "test": "test/flutter", "feature_prefix": "flutter-fe-", "bugfix_prefix": "flutter-fix-", "confirmed": true },
+      "ios": { "main": "master/ios", "test": "test/ios", "feature_prefix": "ios-fe-", "bugfix_prefix": "ios-fix-", "confirmed": true },
+      "frontend": { "main": "master", "test": "test", "confirmed": true },
+      "backend": { "main": "master", "test": "test", "confirmed": true }
+    },
+    "client_lines": {
+      "_说明": "多客户线/多租户项目才需要（如 ShareApp 通版/UB/TenantA）；每条线覆盖 branches 中对应端；单租户项目删除本段",
+      "universal": { "android": { "main": "master/android", "test": "test/android", "confirmed": true } },
+      "rule": "未指明客户线时禁止猜，必须询问用户"
+    },
+    "tapd": {
+      "workspace_id": "TAPD 空间 ID",
+      "platform_field": "软件平台",
+      "platform_field_map": { "软件平台字段值": "本项目 key（用于项目识别）" },
+      "title_patterns": ["标题前缀，如 【海外】"],
+      "title_match_requires_confirmation": true,
+      "version_field": "发现版本",
+      "version_online_values": ["线上版本（命中→线上 bug，强制溯源+独立 bugfix 分支）"],
+      "submit_defaults": {
+        "缺陷原因": "如：软件类>前端类>merchant-app功能bug",
+        "呈现端": "如：安卓merchant-app",
+        "涉及角色": ["安卓"],
+        "更新类型": "缺陷修复",
+        "灰度更新": "无须更新"
+      },
+      "status_flow": { "提交提测目标状态": "已提测（线上）", "测试处理人": "默认测试负责人名" }
+    },
+    "gates": {
+      "_说明": "人工闸门。true=执行到该处必须停下等用户确认",
+      "b_class_direction": true,
+      "write_ops_commit_push_mr_merge": true,
+      "tapd_writeback": true,
+      "extra": ["项目特有额外闸门，如 灰度发布确认"]
+    },
+    "build": {
+      "_说明": "构建验证命令；流水线只把它当编译证据，构建成功≠修复成功",
+      "android_quick": "如 ./gradlew :app:assembleAnxinywDebug",
+      "frontend": "如 pnpm build",
+      "backend": "如 mvn -q compile"
+    },
+    "verify": {
+      "_说明": "模拟测试能力矩阵。能力=false 的端走降级：输出人工兜底项 + 评分封顶 94",
+      "capabilities": {
+        "android_emulator": true,
+        "ios_simulator": false,
+        "web_headless": false,
+        "api_replay": true,
+        "real_device": "manual-fallback"
+      },
+      "engine": "verify-fix.sh（journey JSON 驱动，截图+OCR 断言）",
+      "journey_dir": "journey JSON 存放目录",
+      "env_default": "默认测试环境，如 test2 | ango",
+      "account_ref": "~/.xa_api/accounts.json 里的账号 name",
+      "tenant_guard": "没有明确指示，禁止切到线上客户租户下操作任何数据；只在默认测试环境/测试租户操作"
+    },
+    "logs": {
+      "_说明": "日志库/运行时取证",
+      "logcat_package": "Android 包名（logcat 抓取用）",
+      "api_replay": "xa_api.py 可用环境列表，如 [dev, test, test2, prod]",
+      "remote": "远程日志桥接命令（没有则删除）"
+    },
+    "ci": {
+      "jenkins": {
+        "test_job": "Jenkins TEST 打包 job 名",
+        "rel_job": "Jenkins REL 打包 job 名",
+        "needs_client_param": false,
+        "trigger_via": "api | browser（带 client/钉钉参数时用 browser）"
+      }
+    },
+    "mr": {
+      "template": "高质量 MR 模板（背景/改动点/影响范围/兼容与风险/验证证据/TAPD 可点链接）",
+      "must_include_tapd_link": true,
+      "score_in_git_forbidden": true
+    },
+    "submit_info": {
+      "_说明": "提测信息包默认值，对应 templates/test-submission-info-template.md",
+      "线上必填": ["缺陷单", "引入时间", "引入工单链接", "关联需求", "bug 原因", "影响范围", "提测 MR"],
+      "sql影响度_default": "不涉及",
+      "nacos_default": "不涉及（纯客户端）"
+    },
+    "isolation_checks": [
+      "识别项目后核对 git remote -v 与 repo.remotes 一致，不一致立即中止",
+      "所有写操作只在本项目 repo.path 内进行",
+      "分支名不作为项目判据（test/android 可能多项目同名），以 repo 路径+remote 为准"
+    ],
+    "notes": ["项目特殊禁忌，逐条列出"]
+  }
+}

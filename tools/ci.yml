@@ -1,0 +1,46 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  scrub:
+    name: scrub-check (sensitive info gate)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/scrub-check.sh
+
+  architecture-gate:
+    name: static graph integrity & shared core tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: graph & ledger static audit
+        run: python3 tools/check_graphs.py
+      - name: engines/core unit tests
+        run: python3 engines/core/tests/test_core.py
+
+  engines-regression:
+    name: all engines full offline regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: install engine dependencies
+        run: pip install -q langgraph langgraph-checkpoint-sqlite openai python-docx
+      - name: run unified verify-hub gate
+        run: bash tools/verify-hub.sh
+
+  links:
+    name: directory dead-link check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 hub/kb-directory-gen.py --check

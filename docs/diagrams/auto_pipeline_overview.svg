@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 460" width="1220" height="460" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1220" height="460" fill="#F8FAFC"/>
+  <text x="48" y="44" font-size="22" font-weight="700" fill="#0F172A">AI 自动化流水线总体架构（auto-pipeline）</text>
+  <text x="48" y="68" font-size="12.5" fill="#64748B">解单 → 修复 → 验证 → 对抗审查 → 确定性门禁 → 合并/回填 → 构建/灰度/自动回滚</text>
+  <rect x="977" y="26" width="195" height="32" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1074.5" y="47" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">v0.3 · TL0–TL4</text>
+  <rect x="48" y="114" width="168" height="66" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="132.0" y="142.4" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">TAPD 工单</text>
+  <text x="132.0" y="162.8" font-size="10.8" fill="#475569" text-anchor="middle">开放缺陷</text>
+  <line x1="216" y1="147" x2="238" y2="147" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="238" y="114" width="168" height="66" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="322.0" y="142.4" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">工单接入器</text>
+  <text x="322.0" y="162.8" font-size="10.8" fill="#475569" text-anchor="middle">分流 / 定级</text>
+  <line x1="406" y1="147" x2="428" y2="147" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="428" y="114" width="168" height="66" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="512.0" y="142.4" font-size="12.5" font-weight="700" fill="#1E40AF" text-anchor="middle">修复 Agent</text>
+  <text x="512.0" y="162.8" font-size="10.8" fill="#475569" text-anchor="middle">V6 门禁全程</text>
+  <line x1="596" y1="147" x2="618" y2="147" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="618" y="114" width="168" height="66" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="702.0" y="142.4" font-size="12.5" font-weight="700" fill="#155E75" text-anchor="middle">自动验证</text>
+  <text x="702.0" y="162.8" font-size="10.8" fill="#0E7490" text-anchor="middle">等价模拟+CI+回归</text>
+  <line x1="786" y1="147" x2="808" y2="147" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="808" y="114" width="168" height="66" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="892.0" y="142.4" font-size="12.5" font-weight="700" fill="#5B21B6" text-anchor="middle">审查 Agent</text>
+  <text x="892.0" y="162.8" font-size="10.8" fill="#6D28D9" text-anchor="middle">对抗式复审</text>
+  <line x1="976" y1="147" x2="998" y2="147" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="998" y="114" width="168" height="66" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="1082.0" y="142.4" font-size="12.5" font-weight="700" fill="#B91C1C" text-anchor="middle">门禁汇总器</text>
+  <text x="1082.0" y="162.8" font-size="10.8" fill="#7F1D1D" text-anchor="middle">确定性判定</text>
+  <path d="M 1082 114 L 1082 96 L 512 96 L 512 114" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-red)"/>
+  <rect x="747.5" y="82.0" width="105.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="800.0" y="93.0" font-size="10" font-weight="600" fill="#B91C1C" text-anchor="middle">NO-GO 退回修复</text>
+  <path d="M 1082 180 L 1082 212 L 132 212 L 132 232" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <rect x="584.0" y="198.0" width="32.0" height="15" rx="3" fill="#F8FAFC" opacity="0.92"/>
+  <text x="600.0" y="209.0" font-size="10" font-weight="600" fill="#065F46" text-anchor="middle">GO</text>
+  <rect x="48" y="234" width="168" height="66" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="132.0" y="262.4" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">合并执行器</text>
+  <text x="132.0" y="282.8" font-size="10.8" fill="#047857" text-anchor="middle">MR + merge</text>
+  <line x1="216" y1="267" x2="238" y2="267" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="238" y="234" width="168" height="66" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="322.0" y="262.4" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">提测回填器</text>
+  <text x="322.0" y="282.8" font-size="10.8" fill="#047857" text-anchor="middle">字段 + 汇总表</text>
+  <line x1="406" y1="267" x2="428" y2="267" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="428" y="234" width="168" height="66" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="512.0" y="262.4" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">CI 构建</text>
+  <text x="512.0" y="282.8" font-size="10.8" fill="#475569" text-anchor="middle">Jenkins 打包</text>
+  <line x1="596" y1="267" x2="618" y2="267" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="618" y="234" width="168" height="66" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="702.0" y="262.4" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">打 tag</text>
+  <text x="702.0" y="282.8" font-size="10.8" fill="#475569" text-anchor="middle">版本规范校验</text>
+  <line x1="786" y1="267" x2="808" y2="267" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="808" y="234" width="168" height="66" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="892.0" y="262.4" font-size="12.5" font-weight="700" fill="#92400E" text-anchor="middle">灰度发布</text>
+  <text x="892.0" y="282.8" font-size="10.8" fill="#92400E" text-anchor="middle">prod/gray/gray2</text>
+  <line x1="976" y1="267" x2="998" y2="267" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="998" y="234" width="168" height="66" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" filter="url(#shadow)"/>
+  <text x="1082.0" y="262.4" font-size="12.5" font-weight="700" fill="#065F46" text-anchor="middle">正式发布 / 回滚</text>
+  <text x="1082.0" y="282.8" font-size="10.8" fill="#047857" text-anchor="middle">指标达标 / 熔断</text>
+  <rect x="48" y="336" width="1124" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0" filter="url(#shadow)"/>
+  <text x="66" y="358" font-size="11" font-weight="700" fill="#64748B" letter-spacing="0.6">可信底座（旁路审计 · 指标驱动放权）</text>
+  <rect x="68" y="368" width="340" height="42" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="238.0" y="393.5" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">证据账本（每步写入 stages.md + 哈希清单）</text>
+  <rect x="436" y="368" width="340" height="42" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="606.0" y="393.5" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">度量采集（ai-performance-log.md）</text>
+  <rect x="804" y="368" width="348" height="42" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="978.0" y="393.5" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="middle">人工监督（异常处置 + 10% 抽样审计）</text>
+  <line x1="238" y1="336" x2="1082" y2="300" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="48" y="442" font-size="11" fill="#64748B">三大支柱：分析用模型、判定用代码；修复与审查上下文隔离；证据账本 + 度量日志支撑 TL0→TL4 闸门演进。</text>
+</svg>
