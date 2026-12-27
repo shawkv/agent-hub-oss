@@ -85,6 +85,15 @@ run_step "bugfix-agent Suite" bash -c "
   done
 "
 
+# 6. qa-agent 单元测试与 24 项 Canary 校准门槛
+QA_PY="$(pick_python qa-agent)"
+run_step "qa-agent Suite & Canary" bash -c "
+  set -e
+  cd '$ROOT/engines/qa-agent'
+  '$QA_PY' -m unittest tests/test_qa_agent.py
+  '$QA_PY' -m src.cli canary >/dev/null
+"
+
 echo ""
 if [[ "$FAILURES" -eq 0 ]]; then
   echo "🎉 verify-hub: 全部门禁与引擎回归套件 PASS (0 failures)"

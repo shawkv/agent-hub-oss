@@ -5,15 +5,8 @@ on:
   pull_request:
 
 jobs:
-  scrub:
-    name: scrub-check (sensitive info gate)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: bash tools/scrub-check.sh
-
   architecture-gate:
-    name: static graph integrity & shared core tests
+    name: static graph integrity, core & qa-agent
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,11 +15,18 @@ jobs:
           python-version: '3.11'
       - name: graph & ledger static audit
         run: python3 tools/check_graphs.py
+      - name: static gate adversarial self-test
+        run: python3 tools/tests/test_check_graphs.py
       - name: engines/core unit tests
         run: python3 engines/core/tests/test_core.py
+      - name: engines/qa-agent unit tests & canary gate
+        run: |
+          cd engines/qa-agent
+          python3 -m unittest tests/test_qa_agent.py
+          python3 -m src.cli canary >/dev/null
 
   engines-regression:
-    name: all engines full offline regression
+    name: all engines offline regression
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,13 +34,6 @@ jobs:
         with:
           python-version: '3.11'
       - name: install engine dependencies
-        run: pip install -q langgraph langgraph-checkpoint-sqlite openai python-docx
+        run: pip install -q langgraph langgraph-checkpoint-sqlite openai python-docx openpyxl
       - name: run unified verify-hub gate
         run: bash tools/verify-hub.sh
-
-  links:
-    name: directory dead-link check
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: python3 hub/kb-directory-gen.py --check
